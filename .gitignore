@@ -1,0 +1,7 @@
+.DS_Store
+tools/i2c
+*.pyc
+__pycache__/
+out_sectors/
+sector_*.bin
+*_backup.bin
